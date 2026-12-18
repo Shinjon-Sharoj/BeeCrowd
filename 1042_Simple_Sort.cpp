@@ -1,0 +1,28 @@
+
+#include <iostream>
+#include <algorithm>
+using namespace std;
+
+int main() {
+    int a, b, c;
+
+    cin >> a >> b >> c;
+
+    int arr[3] = {a, b, c};
+
+    sort(arr, arr + 3);
+
+    // Print values in ascending order
+    for (int i = 0; i < 3; i++) {
+        cout << arr[i] << endl;
+    }
+
+    cout << endl;
+
+    // Print values in original order
+    cout << a << endl;
+    cout << b << endl;
+    cout << c << endl;
+
+    return 0;
+}
